@@ -12,7 +12,7 @@
 
 Для этого вызываем метод readFile который находится в объекте DataFrames  передаем  в параметры открытую сессию spark, тип файлов ,  путь до файлов
 
- `def readFile(spark: SparkSession, format: String, path: String): DataFrame = {`
-    `val df = spark.read.format(format).options(Map("inferSchema" -> "true", "sep" -> ",", "header" -> "true")).csv(path)`
-    `df`
-  `}`
+ > `def readFile(spark: SparkSession, format: String, path: String): DataFrame = {`
+>     `val df = spark.read.format(format).options(Map("inferSchema" -> "true", "sep" -> ",", "header" -> "true")).csv(path)`
+>     `df`
+>   `}`
